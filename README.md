@@ -2,7 +2,7 @@
 
 Apakah gejolak pasar global hari ini ikut menggerakkan Rupiah besok? Proyek ini memodelkan hubungan harian antara Indeks VIX dan Kurs JISDOR (Rp/USD) dengan Vector Autoregression Integrated (VARI). Data mencakup 470 hari, dari 1 Oktober 2024 sampai 22 September 2026. Hasilnya disajikan dalam dashboard interaktif **VIX & JISDOR**.
 
-- **Dashboard interaktif:** https://rahiyangraja.github.io/vix-jisdor-vari/Dashboard_Pemodelan_VIX_Kurs_JISDOR_VARI.html
+- **Dashboard interaktif:** https://rahiyangraja.github.io/Pemodelan-VIX-Kurs_JISDOR-VARI/
 - **Analisis:** [Analysis_Pemodelan_VIX_Kurs_JISDOR_VARI.R](Analysis_Pemodelan_VIX_Kurs_JISDOR_VARI.R)
   
 ## Temuan utama
