@@ -96,7 +96,7 @@ Pengaruh itu signifikan, tetapi kecil dan cepat hilang. VIX berguna sebagai siny
 
 ### Dashboard
 
-Unduh [dashboard](Dashboard_Pemodelan_VIX_Kurs_JISDOR_VARI.html), lalu buka di browser. Semua data dan kodenya sudah ada di satu berkas, jadi tidak perlu memasang apa pun atau tersambung ke internet.
+Unduh [`index.html`](index.html), lalu buka di browser. Semua data dan kodenya sudah ada di satu berkas, jadi tidak perlu memasang apa pun atau tersambung ke internet.
 
 ### Analisis
 
@@ -113,7 +113,7 @@ Dashboard tidak ikut berubah bila data atau kode R diubah.
 
 | Berkas | Isi |
 |---|---|
-| [`Dashboard_Pemodelan_VIX_Kurs_JISDOR_VARI.html`](Dashboard_Pemodelan_VIX_Kurs_JISDOR_VARI.html) | Dashboard interaktif dalam satu berkas |
+| [`index.html`](index.html) | Dashboard interaktif dalam satu berkas |
 | [`Analysis_Pemodelan_VIX_Kurs_JISDOR_VARI.R`](Analysis_Pemodelan_VIX_Kurs_JISDOR_VARI.R) | Analisis lengkap, dari uji stasioneritas sampai peramalan |
 | [`Data_Pemodelan_VIX_Kurs_JISDOR_VARI.xlsx`](Data_Pemodelan_VIX_Kurs_JISDOR_VARI.xlsx) | Data harian dan keterangan sumber |
 | `README.md` | Penjelasan proyek |
