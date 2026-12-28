@@ -4,7 +4,7 @@ Proyek ini memodelkan hubungan harian antara volatilitas pasar global (Indeks VI
 
 **Temuan utama:** kenaikan VIX membantu memprediksi pelemahan Rupiah pada hari data berikutnya, tetapi tidak sebaliknya. Pengaruhnya signifikan namun kecil: persamaan kurs hanya menjelaskan 6,95% variasi perubahan harian kurs.
 
-![Tampilan dashboard](docs/preview.png)
+Dashboard: https://rahiyangraja.github.io/Pemodelan-VIX-Kurs_JISDOR-VARI/
 
 ## Dashboard
 
