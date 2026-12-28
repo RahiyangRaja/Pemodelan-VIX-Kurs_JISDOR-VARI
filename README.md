@@ -49,25 +49,6 @@ Ramalan lima hari kerja setelah 22 September 2026:
 | 4 | 14,20 | 17.905 |
 | 5 | 14,19 | 17.911 |
 
-## Struktur repository
-
-```text
-├── index.html                      dashboard
-├── README.md
-├── data/Data_ADW2.xlsx             data harian dan keterangan sumber
-├── R/Analisis_VIX_Jurs_ADW2.R      kode analisis lengkap
-├── laporan/ADW_2A_Kelompok_16.pdf  laporan
-└── docs/preview.png                gambar untuk README
-```
-
-## Menjalankan analisis
-
-1. Pasang R, dan RStudio bila perlu.
-2. Buka `R/Analisis_VIX_Jurs_ADW2.R`, lalu jalankan seluruh kode. Baris pertama memasang paket `readxl`, `urca`, dan `vars`; beri tanda komentar bila ketiganya sudah terpasang.
-3. Saat jendela pemilihan file muncul, pilih `data/Data_ADW2.xlsx`.
-
-Hasil uji tampil di konsol dan grafik tampil di panel Plots. Dashboard tidak ikut berubah bila data atau kode R diubah.
-
 ## Data
 
 | Variabel | Sumber |
@@ -86,9 +67,5 @@ Hanya hari yang memiliki kedua data yang dipakai. Tidak ada nilai yang diisi sen
 
 ## Penyusun
 
-Kelompok 16, Universitas Padjadjaran
-
 - Rahiyang Raja Niskala Prabasmoro
 - Yumna Mauroi Fahrezi
-
-Proyek ini dibuat untuk keperluan akademik dan bukan saran investasi.
