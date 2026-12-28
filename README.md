@@ -8,7 +8,7 @@ Dashboard: https://rahiyangraja.github.io/Pemodelan-VIX-Kurs_JISDOR-VARI/
 
 ## Dashboard
 
-Buka `index.html` di browser. Semua data sudah ada di dalam file, jadi dashboard berjalan tanpa server dan tanpa internet. Isinya:
+Buka `Dashboard_Pemodelan_VIX_Kurs_JISDOR_VARI` di browser. Semua data sudah ada di dalam file, jadi dashboard berjalan tanpa server dan tanpa internet. Isinya:
 
 - grafik VIX dan kurs dengan pilihan rentang waktu
 - simulasi perubahan kurs dari perubahan VIX
