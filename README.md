@@ -49,6 +49,16 @@ Ramalan lima hari kerja setelah 22 September 2026:
 | 4 | 14,20 | 17.905 |
 | 5 | 14,19 | 17.911 |
 
+## Kesimpulan
+ 
+1. **VIX membantu memprediksi kurs, tetapi tidak sebaliknya.** Kenaikan VIX diikuti pelemahan Rupiah pada hari data berikutnya (F = 29,921; p = 7,36 × 10⁻⁸). Perubahan kurs tidak terbukti membantu memprediksi VIX (p = 0,162).
+2. **Pengaruhnya signifikan, tetapi kecil.** Kenaikan VIX sebesar 10 poin persen log menambah perubahan kurs sekitar 0,085% sehari kemudian, atau sekitar Rp15 per USD pada kurs Rp17.883. Guncangan VIX menyumbang sekitar 10,07% ragam galat ramalan kurs; sisanya berasal dari guncangan kurs sendiri.
+3. **Efeknya cepat hilang.** Respons kurs terhadap guncangan VIX mendekati nol mulai hari ke-2, sejalan dengan model yang stabil.
+4. **Ramalan hanya cocok untuk jangka sangat pendek.** Kurs diproyeksikan naik tipis dari Rp17.887 ke Rp17.911 dalam lima hari kerja, tetapi selang 95% pada hari kelima membentang dari Rp17.640 sampai Rp18.186. Arah naik ini belum meyakinkan.
+5. **Model masih bisa diperbaiki.** Residual bebas autokorelasi, tetapi tidak normal dan mengandung efek ARCH. VAR-GARCH dapat dipakai untuk menangkap volatilitas yang berubah-ubah.
+ 
+Secara praktis, VIX berguna sebagai sinyal awal tekanan terhadap Rupiah, tetapi tidak cukup untuk meramalkan kurs harian bila dipakai sendirian.
+
 ## Data
 
 | Variabel | Sumber |
